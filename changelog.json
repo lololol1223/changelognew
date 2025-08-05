@@ -2,6 +2,17 @@
   "version": "1.3.2",
   "entries": [
     {
+      "title": "Improved Aimbot,Triggerbot",
+      "date": "2025-08-05",
+      "content": "Added Delay, Hitchance in Triggerbot."
+    },
+    {
+     {
+      "title": "Fixed minor bugs",
+      "date": "2025-08-04",
+      "content": "Fixed bugs that caused esp not to show etc."
+    },
+    {
       "title": "New FOV Shape Options",
       "date": "2025-08-04",
       "content": "Added circle, square, and triangle options for FOV display. Also introduced background fill toggle."
@@ -13,3 +24,4 @@
     }
   ]
 }
+
